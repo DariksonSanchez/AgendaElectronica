@@ -1,0 +1,11 @@
+C:\ProgramasV\Agenda\Agenda\bin\Debug\Agenda.exe.config
+C:\ProgramasV\Agenda\Agenda\bin\Debug\Agenda.exe
+C:\ProgramasV\Agenda\Agenda\bin\Debug\Agenda.pdb
+C:\ProgramasV\Agenda\Agenda\obj\Debug\Agenda.csproj.AssemblyReference.cache
+C:\ProgramasV\Agenda\Agenda\obj\Debug\Agenda.Form1.resources
+C:\ProgramasV\Agenda\Agenda\obj\Debug\Agenda.Properties.Resources.resources
+C:\ProgramasV\Agenda\Agenda\obj\Debug\Agenda.csproj.GenerateResource.cache
+C:\ProgramasV\Agenda\Agenda\obj\Debug\Agenda.csproj.CoreCompileInputs.cache
+C:\ProgramasV\Agenda\Agenda\obj\Debug\Agenda.exe
+C:\ProgramasV\Agenda\Agenda\obj\Debug\Agenda.pdb
+C:\ProgramasV\Agenda\Agenda\obj\Debug\Agenda.exe.config
